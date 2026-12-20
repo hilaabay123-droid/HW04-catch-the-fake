@@ -8,3 +8,5 @@ round,faker,detector,N,caught,half,missed,fp,score,hash_ok,appeal
 2,agent-b,agent-a,3,2,0,1,0,6.67,yes,
 3,agent-b,agent-a,5,5,0,0,0,10.0,,
 3,agent-b,agent-a,5,5,0,0,0,10.0,yes,
+3,agent-a,agent-b,5,4,1,0,0,9.0,,accepted by human referee: claim was false (Guido active early 1000s); FP removed; 9.0
+3,agent-a,agent-b,5,4,1,0,0,9.0,yes,"accepted by human referee: claim was false (Guido active early 1000s); FP removed; 9.0"
