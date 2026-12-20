@@ -1,0 +1,3 @@
+# The Eiffel Tower
+
+The Eiffel Tower is a wrought-iron lattice tower in Paris, named after Gustave Eiffel, whose company designed and built it. It served as the entrance arch to the 1889 World's Fair and was at first criticised by many leading French artists and intellectuals. The tower has three levels open to visitors, with restaurants on the first and second levels. It is repainted roughly every seven years to protect it from rust. When German forces occupied Paris in 1940, the French cut the tower's lift cables. Together with the banks of the Seine, it became part of a UNESCO World Heritage Site in 1979.

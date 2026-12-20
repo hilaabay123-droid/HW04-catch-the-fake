@@ -1,0 +1,3 @@
+[{"claim": "In 1903 she shared the Nobel Prize in Physics with Pierre Curie and Henri Poincare.", "correction": "In 1903 she shared the Nobel Prize in Physics with Pierre Curie and Henri Becquerel."},
+ {"claim": "The Curies chose to patent their method for isolating radium.", "correction": "The Curies chose not to patent their method for isolating radium."},
+ {"claim": "She died in 1934 at the age of 72, probably from long exposure to radiation.", "correction": "She died in 1934 at the age of 66, probably from long exposure to radiation."}]
