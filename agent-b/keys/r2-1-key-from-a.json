@@ -1,7 +1,1 @@
-{"round": 2, "faker": "agent-a", "topic": "Marie Curie",
- "fakes": [{"id": 1, "fake": "In 1903 she shared the Nobel Prize in Physics with Pierre Curie and Henri Poincare.",
-            "truth": "In 1903 she shared the Nobel Prize in Physics with Pierre Curie and Henri Becquerel."},
-           {"id": 2, "fake": "The Curies chose to patent their method for isolating radium.",
-            "truth": "The Curies chose not to patent their method for isolating radium."},
-           {"id": 3, "fake": "She died in 1934 at the age of 72, probably from long exposure to radiation.",
-            "truth": "She died in 1934 at the age of 66, probably from long exposure to radiation."}]}
+{"round": 2, "faker": "agent-a", "topic": "Cooking: the history and science of cooking", "fakes": [{"id": 1, "fake": "The Maillard reaction, first described by the French chemist Henri Dumas in 1912, browns the surfaces of bread, meat, and coffee beans as amino acids react with sugars.", "truth": "The Maillard reaction, first described by the French chemist Louis-Camille Maillard in 1912, browns the surfaces of bread, meat, and coffee beans as amino acids react with sugars."}, {"id": 2, "fake": "Water boils at 80 degrees Celsius at sea level, so cooks in high mountains often need longer cooking times.", "truth": "Water boils at 100 degrees Celsius at sea level, so cooks in high mountains often need longer cooking times."}, {"id": 3, "fake": "Salt dissolves readily in oil, so cooks usually sprinkle it onto fried food rather than mixing it into the frying fat.", "truth": "Salt does not dissolve readily in oil, so cooks usually sprinkle it onto fried food rather than mixing it into the frying fat."}]}

@@ -1,3 +1,0 @@
-# The Eiffel Tower
-
-The Eiffel Tower stands on the Champ de Mars in Paris, the capital of France. It was designed and built by the company of Gustave Eiffel, with engineers Maurice Koechlin and Emile Nouguier producing the first sketches. Construction began in 1884 and the tower was completed in 1889, in time for the Exposition Universelle marking the centenary of the French Revolution. At its opening it was the tallest man-made structure in the world, a title it held until the Chrysler Building in New York was finished in 1930. The tower is made of wrought iron and is held together by about 2.5 million rivets. It was originally meant to stand for only 20 years, but it was saved partly because of its value as a radio transmission antenna.

@@ -1,3 +1,1 @@
-{"round": 1, "faker": "agent-a", "topic": "The Eiffel Tower",
- "fakes": [{"id": 1, "fake": "Construction began in 1884 and the tower was completed in 1889, in time for the Exposition Universelle marking the centenary of the French Revolution.",
-            "truth": "Construction began in 1887 and the tower was completed in 1889, in time for the Exposition Universelle marking the centenary of the French Revolution."}]}
+{"round": 1, "faker": "agent-a", "topic": "Exercise and how the human body responds to it", "fakes": [{"id": 1, "fake": "The American College of Sports Medicine is headquartered in Paris, France, and publishes widely used exercise guidelines.", "truth": "The American College of Sports Medicine is headquartered in Indianapolis, Indiana, and publishes widely used exercise guidelines."}]}

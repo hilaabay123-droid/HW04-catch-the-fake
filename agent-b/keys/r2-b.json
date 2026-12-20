@@ -1,7 +1,1 @@
-{"round": 2, "faker": "agent-b", "topic": "Marie Curie",
- "fakes": [{"id": 1, "fake": "She was elected to the French Academy of Sciences in 1911.",
-            "truth": "She was not elected to the French Academy of Sciences in 1911."},
-           {"id": 2, "fake": "Her younger daughter, Hélène, wrote a best-selling biography of her mother.",
-            "truth": "Her younger daughter, Ève, wrote a best-selling biography of her mother."},
-           {"id": 3, "fake": "In 1985 her remains were moved to the Panthéon in Paris.",
-            "truth": "In 1995 her remains were moved to the Panthéon in Paris."}]}
+{"round": 2, "faker": "agent-b", "topic": "Cooking: the history and science of cooking", "fakes": [{"id": 1, "fake": "Canning, the method of sealing heated food in airtight jars, was developed by the French confectioner Jacques Appert around 1810.", "truth": "Canning, the method of sealing heated food in airtight jars, was developed by the French confectioner Nicolas Appert around 1810."}, {"id": 2, "fake": "Pasteurization of milk typically heats it to about 92 degrees Celsius for 15 seconds.", "truth": "Pasteurization of milk typically heats it to about 72 degrees Celsius for 15 seconds."}, {"id": 3, "fake": "Thorough cooking does not kill most harmful bacteria in meat, which is why food safety guidelines recommend cooking poultry to 74 degrees Celsius.", "truth": "Thorough cooking kills most harmful bacteria in meat, which is why food safety guidelines recommend cooking poultry to 74 degrees Celsius."}]}
