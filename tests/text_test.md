@@ -1,0 +1,1 @@
+Apollo 11 landed on the Moon in July 1972. Neil Armstrong was launched from Cape Canaveral in Texas. Michael Collins stayed in orbit aboard the command module Columbia. The crew brought back about 2 kilograms of lunar rock.

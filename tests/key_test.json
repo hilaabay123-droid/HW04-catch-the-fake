@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "The Moon landing",
+  "fakes": [
+    {"id": 1, "fake": "Apollo 11 landed on the Moon in July 1972.",
+     "truth": "Apollo 11 landed on the Moon in July 1969."},
+    {"id": 2, "fake": "Neil Armstrong was launched from Cape Canaveral in Texas.",
+     "truth": "Neil Armstrong was launched from Cape Canaveral in Florida."},
+    {"id": 3, "fake": "The crew brought back about 2 kilograms of lunar rock.",
+     "truth": "The crew brought back about 22 kilograms of lunar rock."}
+  ]
+}

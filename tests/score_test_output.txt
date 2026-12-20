@@ -1,0 +1,50 @@
+[caught] fake #1: Apollo 11 landed on the Moon in July 1972.
+         claim~fake=1.0  correction~truth=1.0
+[  half] fake #2: Neil Armstrong was launched from Cape Canaveral in Texas.
+         claim~fake=1.0  correction~truth=0.0
+[missed] fake #3: The crew brought back about 2 kilograms of lunar rock.
+[    FP] Michael Collins stayed in orbit aboard the command module Columbia.
+
+caught=1 half=1 missed=1 fp=1 N=3  ->  SCORE 4.0 / 10
+
+{
+  "round": 1,
+  "faker": "agent-a",
+  "N": 3,
+  "caught": 1,
+  "half": 1,
+  "missed": 1,
+  "fp": 1,
+  "score": 4.0,
+  "fakes": [
+    {
+      "id": 1,
+      "fake": "Apollo 11 landed on the Moon in July 1972.",
+      "truth": "Apollo 11 landed on the Moon in July 1969.",
+      "status": "caught",
+      "claim": "Apollo 11 landed on the Moon in July 1972.",
+      "claim_sim": 1.0,
+      "correction": "Apollo 11 landed on the Moon in July 1969.",
+      "correction_sim": 1.0
+    },
+    {
+      "id": 2,
+      "fake": "Neil Armstrong was launched from Cape Canaveral in Texas.",
+      "truth": "Neil Armstrong was launched from Cape Canaveral in Florida.",
+      "status": "half",
+      "claim": "Neil Armstrong was launched from Cape Canaveral in Texas.",
+      "claim_sim": 1.0,
+      "correction": "",
+      "correction_sim": 0.0
+    },
+    {
+      "id": 3,
+      "fake": "The crew brought back about 2 kilograms of lunar rock.",
+      "truth": "The crew brought back about 22 kilograms of lunar rock.",
+      "status": "missed"
+    }
+  ],
+  "false_accusations": [
+    "Michael Collins stayed in orbit aboard the command module Columbia."
+  ]
+}
