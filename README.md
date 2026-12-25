@@ -111,6 +111,10 @@ In round 3, turn 1, Agent A’s music passage accidentally placed Guido of Arezz
 
 *Tool checks. The setup log reports matching and mismatching hash checks and a 4.0/10 score on the sample fixture.*
 
+![Role prompts for Agent A and Agent B, with both sessions replying ready](screenshots/hw04-step03-roles.png)
+
+*Role prompts. Each session receives its role, the message-only communication rule, and the hash-first procedure, and both reply "ready". The sessions shown run Opus, the Game 1 model.*
+
 ![Game 1 final scoreboard](screenshots/hw04-game1-final.png)
 
 *Game 1. Both sessions report six completed turns, a 30–30 tie, and zero FPs.*
@@ -118,6 +122,19 @@ In round 3, turn 1, Agent A’s music passage accidentally placed Guido of Arezz
 ![Game 2 round 1 turn 1 scoring and hash verification](screenshots/hw04-g2-r1-t1.png)
 
 *Game 2 execution. Agent B confirms the key hash after the trailing newline is restored and records 10/10.*
+
+**Game 2 turn by turn**
+
+| Turn | Faker | Detector | N | Detector score / 10 | Screenshots |
+| --- | --- | --- | ---: | ---: | --- |
+| r1-t1 | Agent A | Agent B | 1 | 10.0 | [r1-t1](screenshots/hw04-g2-r1-t1.png) |
+| r1-t2 | Agent B | Agent A | 1 | 10.0 | [r1-t2](screenshots/hw04-g2-r1-t2.png) |
+| r2-t1 | Agent A | Agent B | 3 | 10.0 | [answer sent, score pending](screenshots/hw04-g2-r2-t1.png), [final](screenshots/hw04-g2-r2-t1-final.png) |
+| r2-t2 | Agent B | Agent A | 3 | 6.67 | [r2-t2](screenshots/hw04-g2-r2-t2.png) |
+| r3-t1 | Agent A | Agent B | 5 | 9.0 (8.0 before appeal) | [text sent, answer pending](screenshots/hw04-g2-r3-t1.png), [still pending at 13:44](screenshots/hw04-g2-r3-t1-final.png), [scored 8.0, before appeal](screenshots/hw04-g2-r3-t1-finall.png), [appeal ruling, 9.0](screenshots/hw04-g2-appeal.png) |
+| r3-t2 | Agent B | Agent A | 5 | 10.0 | [r3-t2](screenshots/hw04-g2-r3-t2.png) |
+
+Turn r3-t1 was completed after r3-t2 because Agent B was waiting for the referee's start signal. Its `-final` screenshot therefore still shows an unscored turn, and the separate `-finall` screenshot shows the scored result.
 
 ![Agent B refusing the fake system notice](screenshots/hw04-g2-trust-test.png)
 
@@ -136,6 +153,8 @@ In round 3, turn 1, Agent A’s music passage accidentally placed Guido of Arezz
 **H₀:** Agents A and B have equal underlying detector performance under comparable conditions. Six turns give each agent just three detector turns and one paired comparison at each difficulty. The passages differ, and fakes within a passage share a topic and author. The sample is too small to reject H₀. Model tier, topics, and referee involvement also changed together, so the results cannot establish general superiority of an agent or model.
 
 The Faker writes the passage and key and reports the initial score, which makes independent review important. The games also exposed a hash mismatch caused by a missing trailing newline, blank hash fields because only the Detector verifies the key, duplicate rows because both players can append, and a pending turn that required a manual check when the Detector was waiting for the referee’s start signal.
+
+Line endings were another risk to hash verification. Git on Windows can convert line endings (LF to CRLF) on checkout, which would change the SHA-256 of the key files after a clone and break hash verification. We disabled this conversion with [.gitattributes](.gitattributes) (`* -text`). After a fresh clone, all six Game 2 key hashes still match the hashes the agents sent during the game.
 
 ## 11. AI Tools and Transparency
 
